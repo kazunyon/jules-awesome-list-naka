@@ -1,17 +1,17 @@
-# Contributing
+# 貢献方法
 
-Thank you for considering contributing to **Awesome Jules Prompts**!
+**Awesome Jules Prompts**への貢献をご検討いただき、ありがとうございます！
 
-## How to Contribute
+## 貢献の仕方
 
-- Add a new prompt to the appropriate section in `README.md`.
-- Keep prompts concise and clear.
-- Submit a pull request and describe your change.
+- `README.md`の適切なセクションに新しいプロンプトを追加してください。
+- プロンプトは簡潔かつ明確に記述してください。
+- プルリクエストを送信し、変更内容を説明してください。
 
-## Style Guide
+## スタイルガイド
 
-- Use inline code formatting for prompt examples (`// like this`).
-- Group related prompts under the right heading.
-- Feel free to suggest new categories if needed.
+- プロンプトの例にはインラインコード形式を使用してください（例：`// このように`）。
+- 関連するプロンプトを適切な見出しの下にまとめてください。
+- 必要であれば、新しいカテゴリを自由に提案してください。
 
-Let’s build this together!
+一緒に素晴らしいものを作りましょう！

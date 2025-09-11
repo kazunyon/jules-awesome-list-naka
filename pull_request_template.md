@@ -1,9 +1,9 @@
-### Description
+### 概要
 
-Please provide a brief description of your addition or change.
+追加または変更した内容について、簡単な説明をお願いします。
 
-### Checklist
+### チェックリスト
 
-- [ ] I've added the prompt in the correct section.
-- [ ] The prompt is helpful, concise, and clear.
-- [ ] I've double-checked the markdown formatting.
+- [ ] 正しいセクションにプロンプトを追加しました。
+- [ ] プロンプトは、役に立ち、簡潔で、明確です。
+- [ ] マークダウンのフォーマットを再確認しました。

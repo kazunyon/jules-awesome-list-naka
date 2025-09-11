@@ -1,219 +1,217 @@
 <p align="center">
-  <img src="assets/jules-readme.png" alt="Jules Awesome List" width="600">
+  <img src="assets/jules-readme.png" alt="Julesプロンプト集" width="600">
 </p>
 
 <div align="center">
-  <h1>Awesome Jules Prompts 🌟</h1>
-  <p>Curated prompts for Jules, an async coding agent from Google Labs.</p>
+  <h1>Jules 優れたプロンプト集 🌟</h1>
+  <p>Google Labsの非同期コーディングエージェント、Julesのための厳選されたプロンプト集です。</p>
   <br>
-  <a href="https://jules.google.com">Visit Jules</a> •
-  <a href="#contributing">Contribute</a>
+  <a href="https://jules.google.com">Julesサイトへ</a> •
+  <a href="#%E8%B2%A2%E7%8C%AE">貢献する</a>
 </div>
 
 ---
+## このリポジトリについて
 
-## Table of Contents
+このリポジトリは、Google Labsによって開発されたAIコーディングアシスタント「Jules」を効果的に活用するための、優れたプロンプト（指示文）を集めたものです。ソフトウェア開発における様々な場面でJulesに的確な指示を与えることで、生産性を飛躍的に向上させることができます。
 
-- [Table of Contents](#table-of-contents)
-- [Everyday Dev Tasks](#everyday-dev-tasks)
-- [Debugging](#debugging)
-- [Documentation](#documentation)
-- [Testing](#testing)
-- [Package Management](#package-management)
-- [AI-Native Tasks](#ai-native-tasks)
-- [Context](#context)
-- [Fun \& Experimental](#fun--experimental)
-- [Start from Scratch](#start-from-scratch)
-- [Contributing](#contributing)
+ここにあるプロンプトは、日常的な開発タスクから、デバッグ、ドキュメント作成、テスト、さらにはAIネイティブなタスクまで、幅広いカテゴリを網羅しています。新しい開発者の方がJulesを使いこなすための手引書として、また経験豊富な方が新たな活用法を見つけるためのヒントとして、ぜひご活用ください。
+
+## 目次
+
+- [このリポジトリについて](#このリポジトリについて)
+- [目次](#目次)
+- [日常的な開発タスク](#日常的な開発タスク)
+- [デバッグ](#デバッグ)
+- [ドキュメンテーション](#ドキュメンテーション)
+- [テスト](#テスト)
+- [パッケージ管理](#パッケージ管理)
+- [AIネイティブタスク](#aiネイティブタスク)
+- [コンテキスト](#コンテキスト)
+- [遊び心と実験](#遊び心と実験)
+- [ゼロから始める](#ゼロから始める)
+- [貢献](#貢献)
 
 ---
 
-## Everyday Dev Tasks
+## 日常的な開発タスク
 
-- `// Refactor {a specific} file from {x} to {y}...`
-  <sub>General-purpose, applies to any language or repo.</sub>
+- `// {特定}のファイルを{x}から{y}にリファクタリングして...`
+  <sub>言語やリポジトリを問わず、汎用的に利用できます。</sub>
 
-- `// Add a test suite...`
-  <sub>Useful for repos lacking test coverage.</sub>
+- `// テストスイートを追加して...`
+  <sub>テストカバレッジが不足しているリポジトリに役立ちます。</sub>
 
-- `// Add type hints to {a specific} Python function...`
-  <sub>Python codebases transitioning to typed code.</sub>
+- `// {特定}のPython関数に型ヒントを追加して...`
+  <sub>型付きコードへ移行中のPythonコードベース向けです。</sub>
 
-- `// Generate mock data for {a specific} schema...`
-  <sub>APIs, frontends, or test-heavy environments.</sub>
+- `// {特定}のスキーマのモックデータを生成して...`
+  <sub>API、フロントエンド、またはテストを多用する環境で有用です。</sub>
 
-- `// Convert these commonJS modules to ES modules...`
-  <sub>JS/TS projects modernizing legacy code.</sub>
+- `// これらのCommonJSモジュールをESモジュールに変換して...`
+  <sub>レガシーコードを近代化するJS/TSプロジェクト向けです。</sub>
 
-- `// Turn this callback-based code into async/await...`
-  <sub>JavaScript or Python codebases improving async logic.</sub>
+- `// このコールバックベースのコードをasync/awaitに書き換えて...`
+  <sub>非同期ロジックを改善するJavaScriptやPythonのコードベース向けです。</sub>
 
-- `// Implement a data class for this dictionary structure...`
-  <sub>Useful for Python projects moving towards more structured data handling with `dataclasses` or Pydantic.</sub>
+- `// この辞書構造のデータクラスを実装して...`
+  <sub>`dataclasses`やPydanticで、より構造化されたデータ処理を目指すPythonプロジェクトに役立ちます。</sub>
 
+## デバッグ
 
+- `// {特定}のエラーを修正するのを手伝って...`
+  <sub>ランタイムエラーやビルドエラーで困っているすべてのリポジトリで使えます。</sub>
 
-## Debugging
+- `// なぜ{この特定コード片}は遅いのですか？`
+  <sub>ループ、関数、またはクエリのパフォーマンスプロファイリングに。</sub>
 
-- `// Help me fix {a specific} error...`
-  <sub>For any repo where you're stuck on a runtime or build error.</sub>
+- `// なぜこの値が未定義(undefined)になるのか突き止めて...`
+  <sub>フロントエンドおよびバックエンドのJS/TSのバグに。</sub>
 
-- `// Why is {this specific snippet of code} slow?`
-  <sub>Performance profiling for loops, functions, or queries.</sub>
+- `// このメモリリークを診断して...`
+  <sub>サーバーサイドアプリや長時間実行されるプロセスに。</sub>
 
-- `// Trace why this value is undefined...`
-  <sub>Frontend and backend JS/TS bugs.</sub>
+- `// この問題をデバッグするためにロギングを追加して...`
+  <sub>原因不明のエラーをトラブルシューティングする際に役立ちます。</sub>
 
-- `// Diagnose this memory leak...`
-  <sub>Server-side apps or long-running processes.</sub>
+- `// この非同期コードの競合状態を見つけて`
+  <sub>JS, Python, Goなどにおける並行処理システムに。</sub>
 
-- `// Add logging to help debug this issue...`
-  <sub>Useful when troubleshooting silent failures.</sub>
+- `// このPythonスクリプトの実行フローを追跡するためにprint文を追加して...`
+  <sub>複雑なPythonスクリプトのデバッグや予期せぬ動作の理解に。</sub>
 
-- `// Find race conditions in this async code`
-  <sub>Concurrent systems in JS, Python, Go, etc.</sub>
 
-- `// Add print statements to trace the execution flow of this Python script...`
-  <sub>For debugging complex Python scripts or understanding unexpected behavior.</sub>
+## ドキュメンテーション
 
+- `// このプロジェクトのREADMEを書いて`
+  <sub>基本的なプロジェクト概要が欠けているリポジトリに。</sub>
 
-## Documentation
+- `// このコードにコメントを追加して`
+  <sub>複雑なロジックの保守性を向上させます。</sub>
 
-- `// Write a README for this project`
-  <sub>Any repo lacking a basic project overview.</sub>
+- `// このエンドポイントのAPIドキュメントを書いて`
+  <sub>RESTまたはGraphQLバックエンドに。</sub>
 
-- `// Add comments to this code`
-  <sub>Improves maintainability of complex logic.</sub>
+- `// このPythonモジュール/クラス/関数のSphinx形式のdocstringを生成して...`
+  <sub>ドキュメント生成にSphinxを使用しているPythonプロジェクトに最適です。</sub>
 
-- `// Write API docs for this endpoint`
-  <sub>REST or GraphQL backends.</sub>
 
-- `// Generate Sphinx-style docstrings for this Python module/class/function...`
-  <sub>Ideal for Python projects using Sphinx for documentation generation.</sub>
+## テスト
 
+- `// このAPIエンドポイントの統合テストを追加して`
+  <sub>Express, FastAPI, Django, Flaskアプリに。</sub>
 
+- `// fetchをモックするテストを書いて`
+  <sub>ブラウザサイドのfetchやaxiosロジックに。</sub>
 
-## Testing
+- `// このテストをMochaからJestに変換して`
+  <sub>JSテストスイートの移行に。</sub>
 
-- `// Add integration tests for this API endpoint`
-  <sub>Express, FastAPI, Django, Flask apps.</sub>
+- `// この関数のプロパティベースのテストを生成して`
+  <sub>関数型またはロジック中心のコードに。</sub>
 
-- `// Write a test that mocks fetch`
-  <sub>Browser-side fetch or axios logic.</sub>
+- `// このテストスイートで低速なネットワーク状況をシミュレートして`
+  <sub>Webおよびモバイルアプリに。</sub>
 
-- `// Convert this test from Mocha to Jest`
-  <sub>JS test suite migrations.</sub>
+- `// この関数の後方互換性を保証するテストを書いて`
+  <sub>ライブラリやSDKのメンテナー向け。</sub>
 
-- `// Generate property-based tests for this function`
-  <sub>Functional or logic-heavy code.</sub>
+- `// この外部API呼び出しをモックするPytestフィクスチャを書いて...`
+  <sub>Pytestを使用し、テストのために堅牢なモッキングが必要なPythonプロジェクトに。</sub>
 
-- `// Simulate slow network conditions in this test suite`
-  <sub>Web and mobile apps.</sub>
 
-- `// Write a test to ensure backward compatibility for this function`
-  <sub>Library or SDK maintainers.</sub>
+## パッケージ管理
 
-- `// Write a Pytest fixture to mock this external API call...`
-  <sub>For Python projects using Pytest and needing robust mocking for testing.</sub>
+- `// リンターをアップグレードして、互換性のない設定変更を自動修正して`
+  <sub>ESLintやPrettierを使用しているJS/TSリポジトリに。</sub>
 
+- `// React 19の変更履歴を見せて`
+  <sub>Reactを使用しているWebフロントエンドアプリに。</sub>
 
+- `// 安全に削除できる依存関係はどれ？`
+  <sub>肥大化した、またはレガシーなコードベースに。</sub>
 
-## Package Management
+- `// これらのパッケージがまだメンテナンスされているか確認して`
+  <sub>セキュリティを重視する、または長期的なプロジェクトに。</sub>
 
-- `// Upgrade my linter and autofix breaking config changes`
-  <sub>JS/TS repos using ESLint or Prettier.</sub>
+- `// 自動更新のためにRenovateかDependabotをセットアップして`
+  <sub>CI/CDを持つアクティブなプロジェクトに最適です。</sub>
 
-- `// Show me the changelog for React 19`
-  <sub>Web frontend apps using React.</sub>
 
-- `// Which dependencies can I safely remove?`
-  <sub>Bloated or legacy codebases.</sub>
+## AIネイティブタスク
 
-- `// Check if these packages are still maintained`
-  <sub>Security-conscious or long-term projects.</sub>
+- `// このリポジトリを分析して、3つの機能アイデアを生成して`
+  <sub>構想段階または新規のプロダクトに。</sub>
 
-- `// Set up Renovate or Dependabot for auto-updates`
-  <sub>Best for active projects with CI/CD.</sub>
+- `// このファイルの技術的負債を特定して`
+  <sub>煩雑または脆弱なロジックを持つコードベースに。</sub>
 
+- `// ファイルをまたいで重複しているロジックを見つけて`
+  <sub>DRY原則が欠けている大規模なリポジトリに。</sub>
 
+- `// 関連する関数をクラスタリングし、リファクタリングを提案して`
+  <sub>ユーティリティやヘルパーが多数存在するプロジェクトに。</sub>
 
-## AI-Native Tasks
+- `// Julesが解決できるように、このイシューのスコープを定義するのを手伝って`
+  <sub>Julesと協力して実際の問題に取り組むために。</sub>
 
-- `// Analyze this repo and generate 3 feature ideas`
-  <sub>Vision-stage or greenfield products.</sub>
+- `// この関数を再利用可能なプラグイン/モジュールに変換して`
+  <sub>ロジック中心のコードをコンポーネント化するために。</sub>
 
-- `// Identify tech debt in this file`
-  <sub>Codebases with messy or fragile logic.</sub>
+- `// このPython関数を並列処理に適した形（例：multiprocessingやthreadingを使用）にリファクタリングして...`
+  <sub>計算集約型のPythonアプリケーションのパフォーマンス最適化に。</sub>
 
-- `// Find duplicate logic across files`
-  <sub>Sprawling repos lacking DRY practices.</sub>
 
-- `// Cluster related functions and suggest refactors`
-  <sub>Projects with lots of utils or helpers.</sub>
+## コンテキスト
 
-- `// Help me scope this issue so Jules can solve it`
-  <sub>For working with Jules on real issues.</sub>
+- `// 最近のコミットに基づいて進捗状況を報告して`
+  <sub>マネジメントや非同期コミュニケーションに。</sub>
 
-- `// Convert this function into a reusable plugin/module`
-  <sub>Componentizing logic-heavy code.</sub>
+- `// 過去7日間のすべての変更を要約して`
+  <sub>休暇明けのキャッチアップに。</sub>
 
-- `// Refactor this Python function to be more amenable to parallel processing (e.g., using multiprocessing or threading)...`
-  <sub>For optimizing performance in computationally intensive Python applications.</sub>
 
+## 遊び心と実験
 
+- `// {特定}のアクションが成功したときに、紙吹雪のアニメーションを追加して`
+  <sub>ユーザーに喜びの瞬間を提供するフロントエンドWebアプリに。</sub>
 
-## Context
+- `// {特定}のビルドが完了したときに、開発者向けのジョークを挿入して`
+  <sub>個人プロジェクトやチームツールに。</sub>
 
-- `// Write a status update based on recent commits`
-  <sub>Managerial and async communication.</sub>
+- `// ターミナルで実行できるミニCLIゲームを構築して`
+  <sub>学習やコミュニティの楽しみに。</sub>
 
-- `// Summarize all changes in the last 7 days`
-  <sub>Catching up after time off.</sub>
+- `// このUIにダークモードのイースターエッグを追加して`
+  <sub>デザイン重視のフロントエンドプロジェクトに。</sub>
 
+- `// このツールをGitHubアプリにして`
+  <sub>再利用可能でプラットフォームに統合されたツールに。</sub>
 
+## ゼロから始める
 
-## Fun & Experimental
+- `// このリポジトリで何が起きてる？`
+  <sub>レガシーなリポジトリや、不慣れなコードへのオンボーディングに最適です。</sub>
 
-- `// Add a confetti animation when {a specific} action succeeds`
-  <sub>Frontend web apps with user delight moments.</sub>
+- `// CORSを有効にした新しいExpressアプリを初期化して`
+  <sub>Node.jsとExpressを使用するWebバックエンドプロジェクトに。</sub>
 
-- `// Inject a developer joke when {a specific} build finishes`
-  <sub>Personal projects or team tools.</sub>
+- `// TurborepoとPNPMを使ってモノレポをセットアップして`
+  <sub>共有依存関係を持つマルチパッケージのJS/TSプロジェクトに。</sub>
 
-- `// Build a mini CLI game that runs in the terminal`
-  <sub>For learning or community fun.</sub>
+- `// PoetryとPytestでPythonプロジェクトをブートストラップして`
+  <sub>クリーンな依存関係とテスト設定を目指すPythonリポジトリに。</sub>
 
-- `// Add a dark mode Easter egg to this UI`
-  <sub>Design-heavy frontend projects.</sub>
+- `// Chrome拡張機能のスターターテンプレートを作成して`
+  <sub>ブラウザ拡張機能開発に。</sub>
 
-- `// Turn this tool into a GitHub App`
-  <sub>Reusable, platform-integrated tools.</sub>
+- `// Webスクレイパーを作りたいんだけど、手伝って`
+  <sub>Python/Nodeを使用したデータスクレイピングや自動化ツールに。</sub>
 
-## Start from Scratch
 
-- `// What's going on in this repo?`
-  <sub>Great for legacy repos or onboarding onto unfamiliar code.</sub>
+## 貢献
 
-- `// Initialize a new Express app with CORS enabled`
-  <sub>Web backend projects using Node.js and Express.</sub>
+貢献を歓迎します！新しいプロンプトの追加、フォーマットの修正、カテゴリの提案など、お気軽にお願いします。
 
-- `// Set up a monorepo using Turborepo and PNPM`
-  <sub>Multi-package JS/TS projects with shared dependencies.</sub>
-
-- `// Bootstrap a Python project with Poetry and Pytest`
-  <sub>Python repos aiming for clean dependency and test setup.</sub>
-
-- `// Create a starter template for a Chrome extension`
-  <sub>Browser extension development.</sub>
-
-- `// I want to build a web scraper—start me off`
-  <sub>Data scraping or automation tools using Python/Node.</sub>
-
-
-
-## Contributing
-
-Your contributions are welcome! Add new prompts, fix formatting, or suggest categories.
-
-- 📄 [Contributing Guide](contributing.md)
-- 🪄 Open a [Pull Request](https://github.com/YOUR_REPO/pulls)
+- 📄 [貢献ガイド](contributing.md)
+- 🪄 [プルリクエストを開く](https://github.com/YOUR_REPO/pulls)
